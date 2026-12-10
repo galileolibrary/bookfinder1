@@ -15,5 +15,5 @@ window.BOOKFINDER_CONFIG = {
   showUnavailableTab: true,
   // Shelf list. In testing this sits next to the page. In production it will
   // point at the central data repo.
-  availabilityUrl: 'availability.json'
+  availabilityUrl: 'https://galileolibrary.github.io/bookfinder-data/galileo/availability.json'
 };
