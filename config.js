@@ -13,6 +13,7 @@ window.BOOKFINDER_CONFIG = {
     '--brass-bright': '#fb923c'
   },
   showUnavailableTab: true,
+  catalogUrl: 'https://galileolibrary.github.io/bookfinder-data/galileo/catalog.json',
   // Shelf list. In testing this sits next to the page. In production it will
   // point at the central data repo.
   availabilityUrl: 'https://galileolibrary.github.io/bookfinder-data/galileo/availability.json'
